@@ -27,6 +27,7 @@ extern bool8 gBikeCameraAheadPanback;
 void DrawWholeMapView(void);
 void CurrentMapDrawMetatileAt(int x, int y);
 void FieldCameraGetPixelOffsetAtGround(s16 *x, s16 *y);
+void FieldCameraGetTilemapOffset(u8 *x, u8 *y);
 void SetCameraPanningCallback(void (*cb)(void));
 void SetCameraPanning(s16 x, s16 y);
 void UpdateCameraPanning(void);

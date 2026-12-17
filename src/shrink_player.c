@@ -4,6 +4,7 @@
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "shrink_player.h"
+#include "shrink_camera.h"
 #include "sprite.h"
 #include "strings.h"
 
@@ -61,6 +62,7 @@ void ApplyPlayerShrinkVisuals(void)
 
     sprite = &gSprites[spriteId];
     scale = GetShrinkAffineScale(GetPlayerShrinkSize());
+    ShrinkCamera_SetZoom(GetPlayerShrinkSize());
 
     if (GetPlayerShrinkSize() == SHRINK_SIZE_NORMAL)
     {
