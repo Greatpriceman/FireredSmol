@@ -50,3 +50,27 @@ EventScript_PalletTown_PlayersHouse_2F_ShutDownPC::
 	special SetHelpContextForMap
 	releaseall
 	end
+
+PalletTown_PlayersHouse_2F_EventScript_SabrinaTest::
+	lock
+	faceplayer
+	msgbox SaffronCity_Gym_Text_SabrinaIntro
+	release
+	end
+
+PalletTown_PlayersHouse_2F_EventScript_Shoe::
+	msgbox PalletTown_PlayersHouse_2F_Text_Shoes, MSGBOX_SIGN
+	end
+
+PalletTown_PlayersHouse_2F_EventScript_UnderBed::
+	lockall
+	goto_if_eq VAR_SHRINK_SIZE, SHRINK_SIZE_NORMAL, PalletTown_PlayersHouse_2F_EventScript_UnderBedTooLarge
+	warp MAP_PALLET_TOWN_PLAYERS_HOUSE_2F_UNDER_BED, 0, 6, 6
+	waitstate
+	releaseall
+	end
+
+PalletTown_PlayersHouse_2F_EventScript_UnderBedTooLarge::
+	msgbox PalletTown_PlayersHouse_2F_Text_UnderBedTooLarge
+	releaseall
+	end
