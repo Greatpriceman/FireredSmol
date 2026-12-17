@@ -7,6 +7,7 @@
 #include "gpu_regs.h"
 #include "overworld.h"
 #include "shrink_camera.h"
+#include "shrink_player.h"
 #include "sprite.h"
 
 #define SHRINK_CAMERA_MAPBASE_BG2 16
@@ -22,8 +23,8 @@ static EWRAM_DATA u8 sBg2TileCache[SHRINK_CAMERA_CACHE_TILES * TILE_SIZE_8BPP] =
 static EWRAM_DATA u8 sBg3TileCache[SHRINK_CAMERA_CACHE_TILES * TILE_SIZE_8BPP] = {};
 static EWRAM_DATA u32 sBg2CacheKeys[SHRINK_CAMERA_CACHE_TILES] = {};
 static EWRAM_DATA u16 sBg3CacheKeys[SHRINK_CAMERA_CACHE_TILES] = {};
-static EWRAM_DATA u8 sBg2CacheCount;
-static EWRAM_DATA u8 sBg3CacheCount;
+static EWRAM_DATA u16 sBg2CacheCount;
+static EWRAM_DATA u16 sBg3CacheCount;
 static EWRAM_DATA u8 sZoomSize = SHRINK_SIZE_NORMAL;
 static EWRAM_DATA bool8 sZoomActive;
 
@@ -244,7 +245,7 @@ static void ScaleObjectSprites(void)
             continue;
 
         spriteId = gObjectEvents[i].spriteId;
-        if (spriteId >= MAX_SPRITES || spriteId == gSprites[playerObj].data[0])
+        if (spriteId >= MAX_SPRITES || (playerObj < OBJECT_EVENTS_COUNT && spriteId == gObjectEvents[playerObj].spriteId))
             continue;
 
         sprite = &gSprites[spriteId];
