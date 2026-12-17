@@ -19,4 +19,6 @@ void CyclePlayerShrinkSize(void);
 void ApplyPlayerShrinkVisuals(void);
 const u8 *GetPlayerShrinkSizeName(void);
 
+void TryEnterSabrinaBody(u8 direction);
+
 #endif // GUARD_SHRINK_PLAYER_H
