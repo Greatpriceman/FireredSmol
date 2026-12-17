@@ -42,7 +42,8 @@
     "gMapGroup_IndoorFiveIslandRoute",
     "gMapGroup_IndoorTwoIslandRoute",
     "gMapGroup_IndoorSixIslandRoute",
-    "gMapGroup_IndoorSevenIslandRoute"
+    "gMapGroup_IndoorSevenIslandRoute",
+    "gMapGroup_SabrinaBody"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -619,5 +620,20 @@
     "SevenIsland_SevaultCanyon_Entrance",
     "SevenIsland_SevaultCanyon",
     "SevenIsland_TanobyRuins"
+  ],
+  "gMapGroup_SabrinaBody": [
+    "SabrinaBody_BootSoles",
+    "SabrinaBody_BootInside",
+    "SabrinaBody_BootTopsLegs",
+    "SabrinaBody_ThighsLowerTorso",
+    "SabrinaBody_MiddleTorso",
+    "SabrinaBody_UpperTorso",
+    "SabrinaBody_LeftArmHand",
+    "SabrinaBody_RightArmHand",
+    "SabrinaBody_Neck",
+    "SabrinaBody_Face",
+    "SabrinaBody_HairForest",
+    "SabrinaBody_Mouth",
+    "SabrinaBody_Nose"
   ]
 }
