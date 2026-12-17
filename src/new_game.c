@@ -29,6 +29,7 @@
 #include "berry_powder.h"
 #include "pokemon_jump.h"
 #include "event_scripts.h"
+#include "shrink_player.h"
 
 // this file's functions
 static void ResetMiniGamesResults(void);
@@ -136,6 +137,7 @@ void NewGameInitData(void)
     ResetPokemonStorageSystem();
     ClearRoamerData();
     gSaveBlock1Ptr->registeredItem = 0;
+    gSaveBlock1Ptr->unused_3D24[0] = SHRINK_SIZE_NORMAL;
     ClearBag();
     NewGameInitPCItems();
     ClearEnigmaBerries();
