@@ -485,6 +485,7 @@ static void InitMapView(void)
     LoadMapTilesetPalettes(gMapHeader.mapLayout);
     DrawWholeMapView();
     InitTilesetAnimations();
+    ShrinkCamera_SetZoom(GetPlayerShrinkSize());
 }
 
 static const struct MapLayout *GetMapLayout(void)
