@@ -500,6 +500,7 @@ void CameraUpdateNoObjectRefresh(void)
         // ResetBerryTreeSparkleFlags();
         tilemap_move_something(&sFieldCameraOffset, deltaX * 2, deltaY * 2);
         RedrawMapSlicesForCameraUpdate(&sFieldCameraOffset, deltaX * 2, deltaY * 2);
+        ShrinkCamera_Update();
     }
 
     coords8_add(&sFieldCameraOffset, movementSpeedX, movementSpeedY);
