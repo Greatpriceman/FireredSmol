@@ -87,6 +87,11 @@ extern const u8 gText_PkmnFainted3[];
 extern const u8 gText_Coins[];
 extern const u8 gText_EggNickname[];
 extern const u8 gText_MenuPokemon[];
+extern const u8 gText_MenuSize[];
+extern const u8 gText_ShrinkSizeNormal[];
+extern const u8 gText_ShrinkSizeShoe[];
+extern const u8 gText_ShrinkSizeRice[];
+extern const u8 gText_ShrinkSizeSpeck[];
 
 extern const u8 gOtherText_Use[];
 extern const u8 gOtherText_Toss[];
