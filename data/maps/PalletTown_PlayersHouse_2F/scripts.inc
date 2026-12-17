@@ -54,7 +54,7 @@ EventScript_PalletTown_PlayersHouse_2F_ShutDownPC::
 PalletTown_PlayersHouse_2F_EventScript_SabrinaTest::
 	lock
 	faceplayer
-	msgbox SaffronCity_Gym_Text_SabrinaIntro
+	msgbox PalletTown_PlayersHouse_2F_Text_SabrinaTest
 	release
 	end
 
