@@ -1,7 +1,7 @@
 {
   "id": "MAP_SABRINABODY_BOOTSOLES",
   "name": "SabrinaBody_BootSoles",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_SABRINA_BODY_BOOT_SOLES",
   "music": "MUS_PALLET",
   "region_map_section": "MAPSEC_PALLET_TOWN",
   "requires_flash": false,
@@ -17,14 +17,14 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 5,
+      "x": 6,
       "y": 1,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_BOOT_INSIDE",
       "dest_warp_id": "0"
     },
     {
-      "x": 5,
+      "x": 6,
       "y": 0,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_BOOT_TOPS_LEGS",
