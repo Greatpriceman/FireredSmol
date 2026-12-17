@@ -10,4 +10,7 @@ extern const u16 gTilesetPalettes_GenericBuilding1[][16];
 extern const u32 gTilesetTiles_DepartmentStore[];
 extern const u16 gTilesetPalettes_DepartmentStore[][16];
 
+extern const u32 gTilesetTiles_SabrinaBody[];
+extern const u16 gTilesetPalettes_SabrinaBody[][16];
+
 #endif // GUARD_TILESETS_H
