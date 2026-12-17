@@ -1,7 +1,7 @@
 {
   "id": "MAP_SABRINABODY_HAIRFOREST",
   "name": "SabrinaBody_HairForest",
-  "layout": "LAYOUT_CELADON_CITY_GYM",
+  "layout": "LAYOUT_SABRINA_BODY_HAIR_FOREST",
   "music": "MUS_PALLET",
   "region_map_section": "MAPSEC_PALLET_TOWN",
   "requires_flash": false,
@@ -17,8 +17,8 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 6,
-      "y": 19,
+      "x": 9,
+      "y": 14,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_FACE",
       "dest_warp_id": "3"
