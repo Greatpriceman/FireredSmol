@@ -9,6 +9,9 @@ PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
     .string "Press the L or R Button!$"
 
 
+PalletTown_PlayersHouse_2F_Text_SabrinaTest::
+	.string "Sabrina is here for the shrinking test!$"
+
 PalletTown_PlayersHouse_2F_Text_Shoes::
 	.string "A pair of shoes.p"
 	.string "At this size, they look enormous!$"
