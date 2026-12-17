@@ -304,6 +304,12 @@ void ShrinkCamera_SetZoom(u8 shrinkSize)
     if (shrinkSize >= SHRINK_SIZE_COUNT)
         shrinkSize = SHRINK_SIZE_NORMAL;
 
+    if (gBGTilemapBuffers1 == NULL || gBGTilemapBuffers2 == NULL || gBGTilemapBuffers3 == NULL)
+    {
+        sZoomSize = shrinkSize;
+        return;
+    }
+
     if (shrinkSize == SHRINK_SIZE_NORMAL)
     {
         if (sZoomActive)
