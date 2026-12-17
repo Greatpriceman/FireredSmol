@@ -6,6 +6,7 @@
 #include "event_object_movement.h"
 #include "new_menu_helpers.h"
 #include "overworld.h"
+#include "shrink_camera.h"
 
 EWRAM_DATA bool8 gBikeCameraAheadPanback = FALSE;
 
@@ -82,6 +83,12 @@ void FieldUpdateBgTilemapScroll(void)
     SetGpuReg(REG_OFFSET_BG2VOFS, r4);
     SetGpuReg(REG_OFFSET_BG3HOFS, r5);
     SetGpuReg(REG_OFFSET_BG3VOFS, r4);
+}
+
+void FieldCameraGetTilemapOffset(u8 *x, u8 *y)
+{
+    *x = sFieldCameraOffset.xTileOffset;
+    *y = sFieldCameraOffset.yTileOffset;
 }
 
 void FieldCameraGetPixelOffsetAtGround(s16 *hofs_p, s16 *vofs_p)
@@ -415,6 +422,7 @@ void CameraUpdate(void)
         // ResetBerryTreeSparkleFlags();
         tilemap_move_something(&sFieldCameraOffset, deltaX * 2, deltaY * 2);
         RedrawMapSlicesForCameraUpdate(&sFieldCameraOffset, deltaX * 2, deltaY * 2);
+        ShrinkCamera_Update();
     }
 
     coords8_add(&sFieldCameraOffset, movementSpeedX, movementSpeedY);
