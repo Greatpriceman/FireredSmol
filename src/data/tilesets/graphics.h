@@ -428,14 +428,14 @@ const u16 gTilesetPalettes_SabrinaBody[][16] =
     INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/05.gbapal"),
     INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/06.gbapal"),
     INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/07.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/08.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/09.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/10.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/11.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/12.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/13.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/14.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/15.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/07.gbapal"),
 };
 
 const u32 gTilesetTiles_Lab[] = INCBIN_U32("data/tilesets/secondary/lab/tiles.4bpp.lz");
