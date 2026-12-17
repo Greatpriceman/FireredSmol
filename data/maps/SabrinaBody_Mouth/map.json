@@ -18,7 +18,7 @@
   "warp_events": [
     {
       "x": 5,
-      "y": 8,
+      "y": 7,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_FACE",
       "dest_warp_id": "1"
