@@ -1,7 +1,7 @@
 {
   "id": "MAP_SABRINABODY_RIGHTARMHAND",
   "name": "SabrinaBody_RightArmHand",
-  "layout": "LAYOUT_HOUSE4",
+  "layout": "LAYOUT_SABRINA_BODY_RIGHT_ARM_HAND",
   "music": "MUS_PALLET",
   "region_map_section": "MAPSEC_PALLET_TOWN",
   "requires_flash": false,
@@ -18,7 +18,7 @@
   "warp_events": [
     {
       "x": 5,
-      "y": 8,
+      "y": 9,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_UPPER_TORSO",
       "dest_warp_id": "2"
