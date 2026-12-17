@@ -229,6 +229,17 @@ const struct Tileset gTileset_GenericBuilding1 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_SabrinaBody =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaBody,
+    .palettes = gTilesetPalettes_SabrinaBody,
+    .metatiles = gMetatiles_SabrinaBody,
+    .metatileAttributes = gMetatileAttributes_SabrinaBody,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Lab =
 {
     .isCompressed = TRUE,
