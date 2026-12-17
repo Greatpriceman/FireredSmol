@@ -85,6 +85,9 @@ const u32 gMetatileAttributes_Cave[] = INCBIN_U32("data/tilesets/secondary/cave/
 const u16 gMetatiles_GameCorner[] = INCBIN_U16("data/tilesets/secondary/game_corner/metatiles.bin");
 const u32 gMetatileAttributes_GameCorner[] = INCBIN_U32("data/tilesets/secondary/game_corner/metatile_attributes.bin");
 
+const u16 gMetatiles_SabrinaBody[] = INCBIN_U16("data/tilesets/secondary/sabrina_body/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaBody[] = INCBIN_U32("data/tilesets/secondary/sabrina_body/metatile_attributes.bin");
+
 const u16 gMetatiles_Lab[] = INCBIN_U16("data/tilesets/secondary/lab/metatiles.bin");
 const u32 gMetatileAttributes_Lab[] = INCBIN_U32("data/tilesets/secondary/lab/metatile_attributes.bin");
 
