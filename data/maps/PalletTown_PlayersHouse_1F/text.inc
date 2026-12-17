@@ -36,3 +36,7 @@ PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
     .string "Oops, wrong side…$"
 
+
+PalletTown_PlayersHouse_1F_Text_Sabrina::
+    .string "SABRINA: Your research is fascinating.\n"
+    .string "At this scale, even my shoes are a world.$"
