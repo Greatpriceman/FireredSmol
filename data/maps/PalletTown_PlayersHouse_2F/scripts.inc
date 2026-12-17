@@ -64,7 +64,7 @@ PalletTown_PlayersHouse_2F_EventScript_Shoe::
 
 PalletTown_PlayersHouse_2F_EventScript_UnderBed::
 	lockall
-	goto_if_eq VAR_SHRINK_SIZE, SHRINK_SIZE_NORMAL, PalletTown_PlayersHouse_2F_EventScript_UnderBedTooLarge
+	goto_if_eq VAR_SHRINK_SIZE, 0, PalletTown_PlayersHouse_2F_EventScript_UnderBedTooLarge
 	warp MAP_PALLET_TOWN_PLAYERS_HOUSE_2F_UNDER_BED, 0, 6, 6
 	waitstate
 	releaseall
