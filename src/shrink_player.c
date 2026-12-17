@@ -1,4 +1,5 @@
 #include "global.h"
+#include "event_data.h"
 #include "gflib.h"
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
@@ -91,6 +92,7 @@ void SetPlayerShrinkSize(u8 size)
         size = SHRINK_SIZE_NORMAL;
 
     gSaveBlock1Ptr->unused_3D24[0] = size;
+    VarSet(VAR_SHRINK_SIZE, size);
     ApplyPlayerShrinkVisuals();
 }
 
