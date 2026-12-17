@@ -45,6 +45,7 @@ const u8 *GetPlayerShrinkSizeName(void)
 
 void ApplyPlayerShrinkVisuals(void)
 {
+    VarSet(VAR_SHRINK_SIZE, GetPlayerShrinkSize());
     u8 objectEventId;
     u8 spriteId;
     u16 scale;
