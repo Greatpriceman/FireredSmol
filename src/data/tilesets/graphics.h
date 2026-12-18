@@ -416,26 +416,147 @@ const u16 gTilesetPalettes_BikeShop[][16] =
 	INCBIN_U16("data/tilesets/secondary/bike_shop/palettes/15.gbapal"),
 };
 
-const u32 gTilesetTiles_SabrinaBody[] = INCBIN_U32("data/tilesets/secondary/sabrina_body/tiles.4bpp.lz");
-
-const u16 gTilesetPalettes_SabrinaBody[][16] =
+const u32 gTilesetTiles_SabrinaBootSoles[] = INCBIN_U32("data/tilesets/secondary/sabrina_bootsoles/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaBootSoles[][16] =
 {
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/00.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/01.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/02.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/03.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/04.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/05.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/06.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/07.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/00.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/01.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/02.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/03.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/04.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/05.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/06.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/sabrina_body/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaBootInside[] = INCBIN_U32("data/tilesets/secondary/sabrina_bootinside/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaBootInside[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaBootTopsLegs[] = INCBIN_U32("data/tilesets/secondary/sabrina_boottopslegs/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaBootTopsLegs[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaThighsLowerTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_thighslowertorso/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaThighsLowerTorso[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaMiddleTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_middletorso/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaMiddleTorso[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaUpperTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_uppertorso/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaUpperTorso[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaLeftArmHand[] = INCBIN_U32("data/tilesets/secondary/sabrina_leftarmhand/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaLeftArmHand[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaRightArmHand[] = INCBIN_U32("data/tilesets/secondary/sabrina_rightarmhand/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaRightArmHand[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaNeck[] = INCBIN_U32("data/tilesets/secondary/sabrina_neck/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaNeck[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_neck/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaFace[] = INCBIN_U32("data/tilesets/secondary/sabrina_face/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaFace[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_face/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaHairForest[] = INCBIN_U32("data/tilesets/secondary/sabrina_hairforest/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaHairForest[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaMouth[] = INCBIN_U32("data/tilesets/secondary/sabrina_mouth/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaMouth[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_mouth/palette.gbapal"),
+};
+
+const u32 gTilesetTiles_SabrinaNose[] = INCBIN_U32("data/tilesets/secondary/sabrina_nose/tiles.4bpp.lz");
+const u16 gTilesetPalettes_SabrinaNose[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/sabrina_nose/palette.gbapal"),
 };
 
 const u32 gTilesetTiles_Lab[] = INCBIN_U32("data/tilesets/secondary/lab/tiles.4bpp.lz");
