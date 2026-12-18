@@ -17,8 +17,8 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 6,
-      "y": 9,
+      "x": 5,
+      "y": 7,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_BOOT_SOLES",
       "dest_warp_id": "0"
