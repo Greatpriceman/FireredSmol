@@ -229,6 +229,149 @@ const struct Tileset gTileset_GenericBuilding1 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_SabrinaBootSoles =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaBootSoles,
+    .palettes = gTilesetPalettes_SabrinaBootSoles,
+    .metatiles = gMetatiles_SabrinaBootSoles,
+    .metatileAttributes = gMetatileAttributes_SabrinaBootSoles,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaBootInside =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaBootInside,
+    .palettes = gTilesetPalettes_SabrinaBootInside,
+    .metatiles = gMetatiles_SabrinaBootInside,
+    .metatileAttributes = gMetatileAttributes_SabrinaBootInside,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaBootTopsLegs =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaBootTopsLegs,
+    .palettes = gTilesetPalettes_SabrinaBootTopsLegs,
+    .metatiles = gMetatiles_SabrinaBootTopsLegs,
+    .metatileAttributes = gMetatileAttributes_SabrinaBootTopsLegs,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaThighsLowerTorso =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaThighsLowerTorso,
+    .palettes = gTilesetPalettes_SabrinaThighsLowerTorso,
+    .metatiles = gMetatiles_SabrinaThighsLowerTorso,
+    .metatileAttributes = gMetatileAttributes_SabrinaThighsLowerTorso,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaMiddleTorso =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaMiddleTorso,
+    .palettes = gTilesetPalettes_SabrinaMiddleTorso,
+    .metatiles = gMetatiles_SabrinaMiddleTorso,
+    .metatileAttributes = gMetatileAttributes_SabrinaMiddleTorso,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaUpperTorso =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaUpperTorso,
+    .palettes = gTilesetPalettes_SabrinaUpperTorso,
+    .metatiles = gMetatiles_SabrinaUpperTorso,
+    .metatileAttributes = gMetatileAttributes_SabrinaUpperTorso,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaLeftArmHand =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaLeftArmHand,
+    .palettes = gTilesetPalettes_SabrinaLeftArmHand,
+    .metatiles = gMetatiles_SabrinaLeftArmHand,
+    .metatileAttributes = gMetatileAttributes_SabrinaLeftArmHand,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaRightArmHand =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaRightArmHand,
+    .palettes = gTilesetPalettes_SabrinaRightArmHand,
+    .metatiles = gMetatiles_SabrinaRightArmHand,
+    .metatileAttributes = gMetatileAttributes_SabrinaRightArmHand,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaNeck =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaNeck,
+    .palettes = gTilesetPalettes_SabrinaNeck,
+    .metatiles = gMetatiles_SabrinaNeck,
+    .metatileAttributes = gMetatileAttributes_SabrinaNeck,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaFace =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaFace,
+    .palettes = gTilesetPalettes_SabrinaFace,
+    .metatiles = gMetatiles_SabrinaFace,
+    .metatileAttributes = gMetatileAttributes_SabrinaFace,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaHairForest =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaHairForest,
+    .palettes = gTilesetPalettes_SabrinaHairForest,
+    .metatiles = gMetatiles_SabrinaHairForest,
+    .metatileAttributes = gMetatileAttributes_SabrinaHairForest,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaMouth =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaMouth,
+    .palettes = gTilesetPalettes_SabrinaMouth,
+    .metatiles = gMetatiles_SabrinaMouth,
+    .metatileAttributes = gMetatileAttributes_SabrinaMouth,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SabrinaNose =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SabrinaNose,
+    .palettes = gTilesetPalettes_SabrinaNose,
+    .metatiles = gMetatiles_SabrinaNose,
+    .metatileAttributes = gMetatileAttributes_SabrinaNose,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Lab =
 {
     .isCompressed = TRUE,

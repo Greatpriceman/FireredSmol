@@ -6,6 +6,10 @@
 #include "shrink_player.h"
 #include "shrink_camera.h"
 #include "sprite.h"
+#include "overworld.h"
+#include "constants/event_objects.h"
+#include "constants/maps.h"
+#include "constants/songs.h"
 #include "strings.h"
 
 static u8 sPlayerShrinkOamMatrix = 0xFF;
@@ -102,4 +106,50 @@ void SetPlayerShrinkSize(u8 size)
 void CyclePlayerShrinkSize(void)
 {
     SetPlayerShrinkSize((GetPlayerShrinkSize() + 1) % SHRINK_SIZE_COUNT);
+}
+
+static bool8 IsSabrinaInDirection(u8 direction)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 x = player->currentCoords.x;
+    s16 y = player->currentCoords.y;
+    s16 sx = x;
+    s16 sy = y;
+    u8 i;
+
+    switch (direction)
+    {
+    case DIR_NORTH: sy--; break;
+    case DIR_SOUTH: sy++; break;
+    case DIR_WEST:  sx--; break;
+    case DIR_EAST:  sx++; break;
+    default: return FALSE;
+    }
+
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        struct ObjectEvent *obj = &gObjectEvents[i];
+        if (!obj->active || obj->isPlayer)
+            continue;
+        if (obj->graphicsId != OBJ_EVENT_GFX_SABRINA)
+            continue;
+        if (obj->currentCoords.x == sx && obj->currentCoords.y == sy)
+            return TRUE;
+    }
+
+    return FALSE;
+}
+
+void TryEnterSabrinaBody(u8 direction)
+{
+    if (GetPlayerShrinkSize() == SHRINK_SIZE_NORMAL)
+        return;
+
+    if (!IsSabrinaInDirection(direction))
+        return;
+
+    PlaySE(SE_WALL_HIT);
+    SetWarpDestinationToMapWarp(MAP_GROUP(MAP_SABRINA_BODY_BOOT_SOLES), MAP_NUM(MAP_SABRINA_BODY_BOOT_SOLES), 0);
+    WarpIntoMap();
+    SetMainCallback2(CB2_LoadMap);
 }

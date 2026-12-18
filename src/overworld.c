@@ -43,6 +43,7 @@
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "start_menu.h"
+#include "shrink_player.h"
 #include "tileset_anims.h"
 #include "trainer_pokemon_sprites.h"
 #include "vs_seeker.h"
@@ -1413,6 +1414,7 @@ static void DoCB1_Overworld(u16 newKeys, u16 heldKeys)
         else
         {
             player_step(fieldInput.dpadDirection, newKeys, heldKeys);
+            TryEnterSabrinaBody(fieldInput.dpadDirection);
         }
     }
     RunQuestLogCB();

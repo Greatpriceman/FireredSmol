@@ -1,0 +1,36 @@
+{
+  "id": "MAP_SABRINABODY_THIGHSLOWERTORSO",
+  "name": "SabrinaBody_ThighsLowerTorso",
+  "layout": "LAYOUT_SABRINA_BODY_THIGHS_LOWER_TORSO",
+  "music": "MUS_PALLET",
+  "region_map_section": "MAPSEC_PALLET_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 7,
+      "elevation": 3,
+      "dest_map": "MAP_SABRINA_BODY_BOOT_TOPS_LEGS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "elevation": 3,
+      "dest_map": "MAP_SABRINA_BODY_MIDDLE_TORSO",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

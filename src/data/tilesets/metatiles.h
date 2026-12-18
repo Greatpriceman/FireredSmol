@@ -85,6 +85,45 @@ const u32 gMetatileAttributes_Cave[] = INCBIN_U32("data/tilesets/secondary/cave/
 const u16 gMetatiles_GameCorner[] = INCBIN_U16("data/tilesets/secondary/game_corner/metatiles.bin");
 const u32 gMetatileAttributes_GameCorner[] = INCBIN_U32("data/tilesets/secondary/game_corner/metatile_attributes.bin");
 
+const u16 gMetatiles_SabrinaBootSoles[] = INCBIN_U16("data/tilesets/secondary/sabrina_bootsoles/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaBootSoles[] = INCBIN_U32("data/tilesets/secondary/sabrina_bootsoles/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaBootInside[] = INCBIN_U16("data/tilesets/secondary/sabrina_bootinside/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaBootInside[] = INCBIN_U32("data/tilesets/secondary/sabrina_bootinside/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaBootTopsLegs[] = INCBIN_U16("data/tilesets/secondary/sabrina_boottopslegs/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaBootTopsLegs[] = INCBIN_U32("data/tilesets/secondary/sabrina_boottopslegs/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaThighsLowerTorso[] = INCBIN_U16("data/tilesets/secondary/sabrina_thighslowertorso/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaThighsLowerTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_thighslowertorso/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaMiddleTorso[] = INCBIN_U16("data/tilesets/secondary/sabrina_middletorso/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaMiddleTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_middletorso/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaUpperTorso[] = INCBIN_U16("data/tilesets/secondary/sabrina_uppertorso/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaUpperTorso[] = INCBIN_U32("data/tilesets/secondary/sabrina_uppertorso/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaLeftArmHand[] = INCBIN_U16("data/tilesets/secondary/sabrina_leftarmhand/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaLeftArmHand[] = INCBIN_U32("data/tilesets/secondary/sabrina_leftarmhand/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaRightArmHand[] = INCBIN_U16("data/tilesets/secondary/sabrina_rightarmhand/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaRightArmHand[] = INCBIN_U32("data/tilesets/secondary/sabrina_rightarmhand/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaNeck[] = INCBIN_U16("data/tilesets/secondary/sabrina_neck/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaNeck[] = INCBIN_U32("data/tilesets/secondary/sabrina_neck/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaFace[] = INCBIN_U16("data/tilesets/secondary/sabrina_face/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaFace[] = INCBIN_U32("data/tilesets/secondary/sabrina_face/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaHairForest[] = INCBIN_U16("data/tilesets/secondary/sabrina_hairforest/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaHairForest[] = INCBIN_U32("data/tilesets/secondary/sabrina_hairforest/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaMouth[] = INCBIN_U16("data/tilesets/secondary/sabrina_mouth/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaMouth[] = INCBIN_U32("data/tilesets/secondary/sabrina_mouth/metatile_attributes.bin");
+
+const u16 gMetatiles_SabrinaNose[] = INCBIN_U16("data/tilesets/secondary/sabrina_nose/metatiles.bin");
+const u32 gMetatileAttributes_SabrinaNose[] = INCBIN_U32("data/tilesets/secondary/sabrina_nose/metatile_attributes.bin");
+
 const u16 gMetatiles_Lab[] = INCBIN_U16("data/tilesets/secondary/lab/metatiles.bin");
 const u32 gMetatileAttributes_Lab[] = INCBIN_U32("data/tilesets/secondary/lab/metatile_attributes.bin");
 
