@@ -17,14 +17,14 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 9,
-      "y": 10,
+      "x": 5,
+      "y": 7,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_BOOT_INSIDE",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
+      "x": 5,
       "y": 0,
       "elevation": 3,
       "dest_map": "MAP_SABRINA_BODY_BOOT_TOPS_LEGS",
